@@ -5,5 +5,8 @@ DartConfiguration.tcl
 Makefile
 *.cmake
 
+# Build output.
+build/
+
 # Ignore vscode settings.
 .vscode/
